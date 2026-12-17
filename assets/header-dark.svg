@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Duc Nguyen — computer graphics, 3D vision and AI">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif}
+  .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  @keyframes scan{0%{transform:translateY(0);opacity:0}10%{opacity:.9}90%{opacity:.9}100%{transform:translateY(190px);opacity:0}}
+  @keyframes blink{0%,100%{opacity:.35}50%{opacity:1}}
+  .scan{animation:scan 6s cubic-bezier(.45,0,.55,1) infinite}
+  .pt{animation:blink 3.2s ease-in-out infinite}
+  @media (prefers-reduced-motion:reduce){.scan,.pt{animation:none}}
+</style>
+<defs>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0d1117" stop-opacity="1"/><stop offset=".46" stop-color="#0d1117" stop-opacity="1"/><stop offset=".6" stop-color="#0d1117" stop-opacity="0"/></linearGradient>
+<linearGradient id="vfade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1117" stop-opacity="1"/><stop offset=".45" stop-color="#0d1117" stop-opacity="0"/></linearGradient>
+<clipPath id="floor"><rect x="0" y="110" width="1200" height="190"/></clipPath>
+</defs>
+<rect width="1200" height="300" fill="#0d1117"/>
+<g clip-path="url(#floor)" stroke="#4a525c" stroke-width="1" fill="none">
+<line x1="352.0" y1="110" x2="-2684.0" y2="340"/>
+<line x1="374.0" y1="110" x2="-2535.5" y2="340"/>
+<line x1="396.0" y1="110" x2="-2387.0" y2="340"/>
+<line x1="418.0" y1="110" x2="-2238.5" y2="340"/>
+<line x1="440.0" y1="110" x2="-2090.0" y2="340"/>
+<line x1="462.0" y1="110" x2="-1941.5" y2="340"/>
+<line x1="484.0" y1="110" x2="-1793.0" y2="340"/>
+<line x1="506.0" y1="110" x2="-1644.5" y2="340"/>
+<line x1="528.0" y1="110" x2="-1496.0" y2="340"/>
+<line x1="550.0" y1="110" x2="-1347.5" y2="340"/>
+<line x1="572.0" y1="110" x2="-1199.0" y2="340"/>
+<line x1="594.0" y1="110" x2="-1050.5" y2="340"/>
+<line x1="616.0" y1="110" x2="-902.0" y2="340"/>
+<line x1="638.0" y1="110" x2="-753.5" y2="340"/>
+<line x1="660.0" y1="110" x2="-605.0" y2="340"/>
+<line x1="682.0" y1="110" x2="-456.5" y2="340"/>
+<line x1="704.0" y1="110" x2="-308.0" y2="340"/>
+<line x1="726.0" y1="110" x2="-159.5" y2="340"/>
+<line x1="748.0" y1="110" x2="-11.0" y2="340"/>
+<line x1="770.0" y1="110" x2="137.5" y2="340"/>
+<line x1="792.0" y1="110" x2="286.0" y2="340"/>
+<line x1="814.0" y1="110" x2="434.5" y2="340"/>
+<line x1="836.0" y1="110" x2="583.0" y2="340"/>
+<line x1="858.0" y1="110" x2="731.5" y2="340"/>
+<line x1="880.0" y1="110" x2="880.0" y2="340"/>
+<line x1="902.0" y1="110" x2="1028.5" y2="340"/>
+<line x1="924.0" y1="110" x2="1177.0" y2="340"/>
+<line x1="946.0" y1="110" x2="1325.5" y2="340"/>
+<line x1="968.0" y1="110" x2="1474.0" y2="340"/>
+<line x1="990.0" y1="110" x2="1622.5" y2="340"/>
+<line x1="1012.0" y1="110" x2="1771.0" y2="340"/>
+<line x1="1034.0" y1="110" x2="1919.5" y2="340"/>
+<line x1="1056.0" y1="110" x2="2068.0" y2="340"/>
+<line x1="1078.0" y1="110" x2="2216.5" y2="340"/>
+<line x1="1100.0" y1="110" x2="2365.0" y2="340"/>
+<line x1="1122.0" y1="110" x2="2513.5" y2="340"/>
+<line x1="1144.0" y1="110" x2="2662.0" y2="340"/>
+<line x1="1166.0" y1="110" x2="2810.5" y2="340"/>
+<line x1="1188.0" y1="110" x2="2959.0" y2="340"/>
+<line x1="1210.0" y1="110" x2="3107.5" y2="340"/>
+<line x1="1232.0" y1="110" x2="3256.0" y2="340"/>
+<line x1="1254.0" y1="110" x2="3404.5" y2="340"/>
+<line x1="1276.0" y1="110" x2="3553.0" y2="340"/>
+<line x1="1298.0" y1="110" x2="3701.5" y2="340"/>
+<line x1="1320.0" y1="110" x2="3850.0" y2="340"/>
+<line x1="1342.0" y1="110" x2="3998.5" y2="340"/>
+<line x1="1364.0" y1="110" x2="4147.0" y2="340"/>
+<line x1="1386.0" y1="110" x2="4295.5" y2="340"/>
+<line x1="1408.0" y1="110" x2="4444.0" y2="340"/>
+<line x1="0" y1="110.0" x2="1200" y2="110.0"/>
+<line x1="0" y1="122.8" x2="1200" y2="122.8"/>
+<line x1="0" y1="139.7" x2="1200" y2="139.7"/>
+<line x1="0" y1="162.0" x2="1200" y2="162.0"/>
+<line x1="0" y1="191.4" x2="1200" y2="191.4"/>
+<line x1="0" y1="230.3" x2="1200" y2="230.3"/>
+<line x1="0" y1="281.6" x2="1200" y2="281.6"/>
+</g>
+<rect width="1200" height="300" fill="url(#vfade)"/>
+<rect width="1200" height="300" fill="url(#fade)"/>
+<g class="scan"><line x1="0" y1="110" x2="1200" y2="110" stroke="#ff6a3d" stroke-width="1.5" stroke-opacity=".7"/></g>
+<circle class="pt" style="animation-delay:-2.08s" cx="840.3" cy="177.1" r="2.7" fill="#ff6a3d"/>
+<circle class="pt" style="animation-delay:-1.17s" cx="994.4" cy="135.9" r="2.0" fill="#ff6a3d"/>
+<circle class="pt" style="animation-delay:-0.12s" cx="983.0" cy="133.5" r="2.0" fill="#ff6a3d"/>
+<circle class="pt" style="animation-delay:-0.29s" cx="807.9" cy="195.1" r="3.0" fill="#ff6a3d"/>
+<circle class="pt" style="animation-delay:-0.40s" cx="1110.7" cy="193.6" r="3.0" fill="#ff6a3d"/>
+<circle class="pt" style="animation-delay:-3.03s" cx="1031.0" cy="160.6" r="2.5" fill="#ff6a3d"/>
+<circle class="pt" style="animation-delay:-3.12s" cx="938.7" cy="218.6" r="3.4" fill="#ff6a3d"/>
+<circle class="pt" style="animation-delay:-0.93s" cx="1123.4" cy="131.6" r="2.0" fill="#ff6a3d"/>
+<circle class="pt" style="animation-delay:-0.99s" cx="827.1" cy="147.7" r="2.2" fill="#ff6a3d"/>
+<circle class="pt" style="animation-delay:-1.86s" cx="852.3" cy="257.8" r="4.1" fill="#ff6a3d"/>
+<circle class="pt" style="animation-delay:-1.75s" cx="929.0" cy="228.8" r="3.6" fill="#ff6a3d"/>
+<circle class="pt" style="animation-delay:-0.66s" cx="803.8" cy="134.3" r="2.0" fill="#ff6a3d"/>
+<circle class="pt" style="animation-delay:-1.01s" cx="951.0" cy="235.6" r="3.7" fill="#ff6a3d"/>
+<circle class="pt" style="animation-delay:-0.96s" cx="961.3" cy="220.0" r="3.5" fill="#ff6a3d"/>
+<circle class="pt" style="animation-delay:-0.78s" cx="1059.6" cy="254.3" r="4.0" fill="#ff6a3d"/>
+<circle class="pt" style="animation-delay:-2.80s" cx="990.1" cy="218.2" r="3.4" fill="#ff6a3d"/>
+<circle class="pt" style="animation-delay:-3.14s" cx="895.2" cy="243.6" r="3.9" fill="#ff6a3d"/>
+<circle class="pt" style="animation-delay:-2.42s" cx="947.2" cy="143.4" r="2.2" fill="#ff6a3d"/>
+<circle class="pt" style="animation-delay:-0.13s" cx="975.6" cy="148.9" r="2.3" fill="#ff6a3d"/>
+<circle class="pt" style="animation-delay:-1.83s" cx="1085.8" cy="233.6" r="3.7" fill="#ff6a3d"/>
+<circle class="pt" style="animation-delay:-2.22s" cx="905.5" cy="267.6" r="4.3" fill="#ff6a3d"/>
+<circle class="pt" style="animation-delay:-1.46s" cx="1012.0" cy="221.5" r="3.5" fill="#ff6a3d"/>
+<text class="m" x="56" y="92" font-size="14" letter-spacing="2.5" fill="#ff6a3d">COMBI2K2 · FRANCE</text>
+<text class="t" x="54" y="160" font-size="60" font-weight="700" letter-spacing="-1.5" fill="#e6edf3">Duc Nguyen</text>
+<text class="t" x="56" y="204" font-size="21" fill="#9198a1">Computer graphics, 3D vision and AI —</text>
+<text class="t" x="56" y="234" font-size="21" fill="#9198a1">turned into tools people actually use.</text>
+</svg>
